@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krupa Patil Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:40px;
+        }
+
+        header h1{
+            font-size:40px;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:20px;
+        }
+
+        nav{
+            background:#333;
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            padding:15px;
+        }
+
+        nav button{
+            margin:8px;
+            padding:12px 20px;
+            border:none;
+            border-radius:5px;
+            background:#007bff;
+            color:white;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        nav button:hover{
+            background:#0056b3;
+        }
+
+        .tab-content{
+            display:none;
+            width:80%;
+            margin:30px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .active{
+            display:block;
+        }
+
+        h2{
+            color:#007bff;
+            margin-bottom:20px;
+            border-bottom:2px solid #ddd;
+            padding-bottom:10px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+
+        .profile{
+            text-align:center;
+        }
+
+        .profile img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            border:4px solid #007bff;
+            margin-bottom:20px;
+        }
+
+        .project{
+            margin-bottom:25px;
+        }
+
+        .project img{
+            width:100%;
+            max-width:400px;
+            border-radius:10px;
+            margin-top:10px;
+        }
+
+        .resume-btn{
+            display:inline-block;
+            background:#007bff;
+            color:white;
+            padding:12px 20px;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .resume-btn:hover{
+            background:#0056b3;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        @media(max-width:768px){
+            .tab-content{
+                width:95%;
+            }
+
+            nav button{
+                width:140px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Krupa Patil Portfolio</h1>
+    <p>Data Science Student</p>
+</header>
+
+<nav>
+    <button onclick="showTab('home')">Home</button>
+    <button onclick="showTab('about')">About</button>
+    <button onclick="showTab('education')">Education</button>
+    <button onclick="showTab('skills')">Skills</button>
+    <button onclick="showTab('projects')">Projects</button>
+    <button onclick="showTab('resume')">Resume</button>
+    <button onclick="showTab('contact')">Contact</button>
+</nav>
+
+<!-- Home Section -->
+<div id="home" class="tab-content active">
+    <h2>Welcome</h2>
+    <p>
+        Hello! Welcome to my personal portfolio website.
+        I am a Data Science student passionate about technology,
+        programming, and web development.
+    </p>
+</div>
+
+<!-- About Section -->
+<div id="about" class="tab-content">
+    <h2>About Me</h2>
+
+    <div class="profile">
+        <!-- Add your photo here -->
+       <img src="C:\Users\krupa\OneDrive\Pictures\krupatil.jpeg" alt="Student photo"  style="width:150px;height:170px;">
+    </div>
+
+    <p>
+        I am a Data Science student interested in web development,
+        programming, software engineering, artificial intelligence,
+        and data analytics. I enjoy learning new technologies and
+        developing innovative projects.
+    </p>
+</div>
+
+<!-- Education Section -->
+<div id="education" class="tab-content">
+    <h2>Education</h2>
+
+    <h3>B.Tech Computer Science (Data Science)</h3>
+    <p>D. Y. Patil College of Engineering, Kolhapur (2024–2028)</p>
+    <br>
+
+    <h3>HSC</h3>
+    <p>Abhinav Academy, Gadhinglaj</p>
+    <br>
+
+    <h3>SSC</h3>
+    <p>Sadhana High School</p>
+</div>
+
+<!-- Skills Section -->
+<div id="skills" class="tab-content">
+    <h2>Skills</h2>
+
+    <ul>
+        <li>Python</li>
+        <li>C Programming</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+        <li>Data Analysis</li>
+        <li>Problem Solving</li>
+    </ul>
+</div>
+
+<!-- Projects Section -->
+<div id="projects" class="tab-content">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>EVM Project</h3>
+        <p>
+            The EVM Web Application is a secure online voting system
+            that allows users to vote digitally.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Data Cleaning Challenge Game</h3>
+        <p>
+            This project makes data cleaning fun by turning it into an
+            interactive game. Students learn by solving challenges using
+            messy datasets with points and levels.
+        </p>
+    </div>
+</div>
+
+<!-- Resume Section -->
+<div id="resume" class="tab-content">
+    <h2>Resume</h2>
+
+    <p>Click the button below to download my resume.</p>
+
+    <br><br>
+
+    <!-- Add your PDF file -->
+    <a href="C:\Users\krupa\OneDrive\Documents\resume.html">
+        Download Resume
+    </a>
+</div>
+
+<!-- Contact Section -->
+<div id="contact" class="tab-content">
+    <h2>Contact</h2>
+
+    <p><strong>Email:</strong> krupapatil@2401.com</p>
+    <br>
+
+    <p><strong>Phone:</strong> +91 8530892034</p>
+    <br>
+
+    <p><strong>LinkedIn:</strong> Krupa Patil</p>
+</div>
+
+<footer>
+    © 2026 Krupa Patil 
+</footer>
+
+<script>
+    function showTab(tabId) {
+        let tabs = document.getElementsByClassName("tab-content");
+
+        for(let i = 0; i < tabs.length; i++) {
+            tabs[i].classList.remove("active");
+        }
+
+        document.getElementById(tabId).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
